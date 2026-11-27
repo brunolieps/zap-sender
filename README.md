@@ -2,6 +2,8 @@
 
 App desktop (Rust + egui) para enviar uma mensagem personalizada do WhatsApp para listas pequenas de números, com fila espaçada, histórico e opt-out.
 
+> Desenvolvido por Bruno de Oliveira Lira com suporte de IA (OpenCode), em 27/11/2026.
+
 > Aviso: usa o motor não oficial `whatsapp-rust`. Pode violar os termos do WhatsApp e levar ao banimento do número. Use um chip secundário, mensagens curtas e intervalos longos.
 
 ## Requisitos

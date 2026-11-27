@@ -1,0 +1,30 @@
+[package]
+name = "zap-sender"
+version = "0.1.0"
+edition = "2024"
+description = "Envio de mensagens do WhatsApp para uma lista de números"
+
+[dependencies]
+anyhow = "1"
+chrono = "0.4"
+eframe = "0.37"
+image = "0.25"
+qrcode = { version = "0.15", features = ["image"] }
+rand = "0.10"
+rfd = "0.18"
+# Mesma versão de libsqlite3-sys usada pelo whatsapp-rust (0.37): só uma lib sqlite3 por binário.
+rusqlite = { version = "=0.39.0", features = ["bundled"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+whatsapp-rust = { version = "=0.7.0", default-features = false, features = [
+    "sqlite-storage",
+    "tokio-transport",
+    "tokio-runtime",
+    "tokio-native",
+    "ureq-client",
+] }
+
+[lints.rust]
+unused_crate_dependencies = "allow"
+
+[lints.cargo]
+unused_dependencies = "allow"

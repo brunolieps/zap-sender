@@ -1,0 +1,7 @@
+/target
+*.db
+*.db-shm
+*.db-wal
+*.png
+!assets/icon.png
+!assets/icon-256.png

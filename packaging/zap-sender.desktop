@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Zap Sender
+GenericName=Envio de mensagens em lote
+Comment=Envio de mensagens do WhatsApp para listas pequenas
+Exec=@EXEC@
+Icon=zap-sender
+Terminal=false
+Categories=Utility;
+StartupNotify=true
+Keywords=WhatsApp;mensagens;lote;
